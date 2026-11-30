@@ -1,9 +1,11 @@
 ---
-title: "Centralization, Vertical Silos, and Reforming the Stock"
+title: "Centralization, Vertical Silos, and Reforming the Stock [Update: 2026.11.30]"
 date: 2026-11-23T17:00:00+08:00
 draft: false
-tags: ["Politics", "Reform"]
-summary: "Centralization achieved, reform unachieved—reflections always profound, work always slow."
+tags:
+  - Politics
+  - Reform
+summary: Centralization achieved, reform unachieved—reflections always profound, work always slow.
 ---
 
 In every dynasty, reform has had to begin with centralization. Without it, even the most ambitious reform goals are ground down—layer by self-interested layer of implementation—into something that roughly preserves the status quo.
