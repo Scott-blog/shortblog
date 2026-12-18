@@ -1,5 +1,5 @@
 ---
-title: "Blood Requital, AI, and the Birth of a New State"
+title: "Blood Requital, AI, and the Future of the State"
 date: 2026-12-18T10:15:00+08:00
 draft: false
 tags: ["AI", "Politics"]
